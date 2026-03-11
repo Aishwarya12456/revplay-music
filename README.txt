@@ -110,9 +110,8 @@ FUTURE ENHANCEMENTS
 
 AUTHOR
 ------
-Name: Pranjal Sanjay Palpattuwar
-Email: palpattuwarpranjal@gmail.com
-LinkedIn: https://www.linkedin.com/in/pranjal-palpattuwar-784874246
+Name: Aishwarya  Kalahal
+Email: snmaishwaryabkalahal@gmail.com
 
 END OF FILE
 -----------
