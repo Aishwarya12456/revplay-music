@@ -1,0 +1,11 @@
+2026-01-31 10:25:42,136 WARN com.revplay.service.AuthService - Login failed
+2026-01-31 10:27:23,606 WARN com.revplay.service.AuthService - Login failed
+2026-01-31 10:28:39,569 INFO com.revplay.service.AuthService - Login success: 3
+2026-03-11 16:28:44,276 ERROR com.service.AuthService - User registration failed: snm@gmail.com
+2026-03-11 16:33:43,824 ERROR com.service.AuthService - User registration failed: ss@gmail.com
+2026-03-11 16:35:32,073 INFO com.service.AuthService - User registered successfully: A@gmail.com
+2026-03-11 16:35:49,979 INFO com.service.AuthService - Login successful: A@gmail.com
+2026-03-11 16:38:12,510 INFO com.service.AuthService - Login successful: A@gmail.com
+2026-03-11 19:30:57,379 WARN com.service.AuthService - Login failed: Invalid credentials for Aishwarya@gmail.com
+2026-03-11 19:32:19,553 INFO com.service.AuthService - Login successful: A@gmail.com
+2026-03-11 19:38:51,348 WARN com.service.AuthService - Login failed: Invalid credentials for test@gmail.com
